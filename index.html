@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="parent">
+        <div id="child1">
+            <h1 id="heading">colorama</h1>
+        </div>
+
+        <div id="child2">
+            <div id="area" contenteditable="true"> Type your text..... </div>
+        </div>
+        
+        <div id="child3">
+            <button id="download-btn">Download</button>
+            
+        </div>
+       
+        <div id="child4">
+            <div id="bgcolor">
+                <h2>Choose Bg color</h2>
+           
+             <button class="btn" style="background-color: red;" onclick="changeBgColor('red')"></button>
+
+
+             <button class="btn" style="background-color: green;" onclick="changeBgColor('green')"></button>
+
+              <button class="btn" style="background-color: yellow;" onclick="changeBgColor('yellow')"></button>
+
+               <button class="btn" style="background-color: blue;" onclick="changeBgColor('blue')"></button>
+
+               <input type="color" oninput="changeBgColor(event.target.value)">
+
+            </div>
+            <div id="textcolor">
+                <h2> choose text color</h2>
+                <button class="btn" style="background-color: red;" onclick="changeTextColor('red')"></button>
+
+                <button class="btn" style="background-color: green;" onclick="changeTextColor('green')"></button>
+
+                <button class="btn" style="background-color: yellow;" onclick="changeTextColor('yellow')"></button>
+
+                <button class="btn" style="background-color: blue;" onclick="changeTextColor('blue')"></button>
+
+                    <input type="color" oninput="changeTextColor(event.target.value)">
+
+            </div>
+            <div id="bgimage">
+                <h2>choose Bg image</h2>
+                <button class="btn" style="background-image: url(Ntr\ 4.jpg);background-size: cover;" onclick="changeBgImage('ntr\ 4.jpg')"></button>
+                <button class="btn" style="background-image: url(dinesh.jpeg);background-size: cover;" onclick="changeBgImage('dinesh.jpeg')"></button>
+                <button class="btn" style="background-image: url(krish.png);background-size: cover;" onclick="changeBgImage('krish.png')"></button>
+                <button class="btn" style="background-image: url(krish.png);background-size: cover;" onclick="changeBgImage('krish.png')"></button>
+
+
+            </div>
+            <div id="font">
+                <h2>choose font family</h2>
+                <br>
+                <span style="font-family: verdana;" onclick="changeFont('verdana')"> Hello </span>
+
+                <span style="font-family: impact;" onclick="changeFont('impact')"> Hello </span>
+
+                <span style="font-family: courier;" onclick="changeFont('courier')"> Hello </span>
+
+                <span style="font-family: georgia;" onclick="changeFont('georgia')"> Hello </span>
+
+            </div>
+            
+        </div>
+
+
+    </div>
+     <script src="color.js"> </script>
+</body>
+</html>

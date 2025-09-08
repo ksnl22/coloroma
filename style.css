@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+#parent{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 10px;
+}
+#heading{
+    font-size: 50px;
+    background: linear-gradient(red,yellow,green);
+    color: transparent;
+    background-clip: text;
+}
+#area{
+ height: 300px;
+ width: 300px;
+ font-size:22px;
+ font-weight: 600px;
+ border: 1px solid black;
+
+}
+#download-btn{
+    height: 42px;
+    width: fit-content;
+    padding: 10px;
+    font-size: 20px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#child4{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   flex-wrap: wrap;
+  column-gap: 10px;
+}
+#bgcolor,#textcolor,#bgimage,#font{
+    height: 200px;
+    width: 300px;
+    border: 1px solid black;
+}
+.btn{
+    height: 35px;
+    width: 35px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+span{
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+#area{
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
